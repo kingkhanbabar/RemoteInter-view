@@ -5,6 +5,7 @@ import './App.css'
 
 function App() {
   const [count, setCount] = useState(0)
+  const [starVisible, setStarVisible] = useState(true)
 
   return (
     <>
@@ -24,6 +25,12 @@ function App() {
         <p>
           Edit <code>src/App.jsx</code> and save to test HMR
         </p>
+      </div>
+      <div className="card">
+        <button onClick={() => setStarVisible(!starVisible)}>
+          Toggle Star Visibility
+        </button>
+        {starVisible && <span>⭐</span>}
       </div>
       <p className="read-the-docs">
         Click on the Vite and React logos to learn more
