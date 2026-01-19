@@ -6,7 +6,7 @@ const app = express();
 
 const __dirname =path.resolve()
 
-
+ 
 app.get("/health",(req,res) =>{
     res.status(200).json({msg:"success from is up api"});
 });
